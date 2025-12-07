@@ -1,0 +1,187 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+:root{
+    --bg-color: #ffffff;
+    --text-color: #111;
+}
+body{
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    padding: 1rem;
+    line-height: 1.6;
+    transition: 0.3s ease;
+}
+body.dark{
+    --bg-color: #111;
+    --text-color: #ffffff;
+   
+}
+#themeToggle{
+    position:absolute;
+    top: 1.5rem;
+    right: 1rem;
+    background: none;
+    font-size: 1.7rem;
+    color: inherit;
+    cursor: pointer;
+    border: none;
+}
+header{
+    margin-bottom: 2rem;
+    text-align: center;
+}
+header h1{
+    margin-bottom: 0.5rem;
+    font-size: 2rem;
+}
+#searchInput{
+    width: 100%;
+    max-width: 400px;
+    padding: 0.6rem;
+    font-size: 1rem;
+    border: 1px solid #ccc ;
+    border-radius: 10px; 
+}
+#postsContainer{
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+.post-preview{
+    border-bottom: 1px solid #eee;
+    padding-bottom: 1rem;
+}
+.post-preview h2{
+   font-size: 1.7rem;
+   color: var(--text-color);
+   font-weight: bold;
+}
+.post-preview p{
+   margin-top: 0.5rem;
+   color: var(--text-color);
+}
+.post-preview a{
+   display: inline-block;
+   margin-top: 0.5rem;
+   color: #007acc;
+   text-decoration: none;
+   font-weight: 500;
+}
+.post-preview a:hover{
+    text-decoration: underline;
+}
+
+/*comment for post.html*/
+
+.comment-box{
+    margin-top: 2rem;
+}
+.comment-box input{
+   width: 100%;
+    padding: 0.8rem;
+    font-size: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    resize: vertical; 
+}
+.comment-box textarea{
+    width: 100%;
+    padding: 0.4rem;
+    font-size: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    resize: vertical;
+    margin-top: 2rem;
+}
+.comment-box button{
+    margin-top: 0.5rem;
+    padding: 0.6rem 1rem;
+    border: none;
+    background-color: #007acc;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.comment-box button:hover{
+    background-color: #005fa3;
+}
+.comment-list{
+    margin-top: 1.5rem;
+}
+.comment{
+    background: var(--bg-color);
+    padding: 0.8rem;
+    border-radius: 5px;
+    margin-bottom: 1rem;
+    color: var(--text-color);
+}
+.footer-social{
+    margin: 0 0.5rem;
+    font-size: 1.7rem;
+    
+}
+.footer-social .whatsapp{
+   color: #25D366;
+    
+}
+.footer-social .whatsapp:hover{
+    color: #fff;
+}
+.footer-social .twitter{
+   color: #1DA1F2;
+    
+}
+.footer-social .twitter:hover{
+    color: #fff;
+}
+.footer-social .github{
+   color: #ccc;
+    
+}
+.footer-social .github:hover{
+    color: #fff;
+}
+footer{
+   background-color: #111;
+   color: #fff;
+   padding: 1rem 0.1rem;
+   text-align: center;
+   font-size: 0.9rem;
+   width: 22rem;
+   margin-top: 1rem;
+   
+}
+.avatar{
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    background: blue;
+    color: var(--text-color);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 10px;
+    font-weight: bold;
+}
+.comment{
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin-bottom: 1rem;
+}
+@media (min-width:768px) {
+    body{
+        padding: 2rem 5%;
+    }
+    header h1{
+        font-size: 2.5rem;
+    }
+    .post-preview h2{
+        font-size: 1.8rem;
+    }
+}
